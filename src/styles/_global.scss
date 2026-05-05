@@ -1,0 +1,18 @@
+body {
+    font-family: $font-stack;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: $base-font-size;
+  }
+  
+  // Ensure all elements have the same box-sizing
+  *,
+  *::before,
+  *::after {
+    box-sizing: inherit;
+  }
+  
+  // Add additional global styles as needed
+  
+  

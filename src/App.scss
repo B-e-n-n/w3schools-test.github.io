@@ -1,0 +1,18 @@
+// src/App.scss
+
+@use './styles/_variables' as *; // Use variables with a namespace
+
+body {
+  font-family: $font-stack;
+  background-color: $background-color;
+  margin: 0;
+  padding: 0;
+  color: $text-color;
+}
+
+h1 {
+  font-size: $heading-font-size;
+  text-align: center;
+  margin: 20px 0;
+  color: $primary-color; // Use primary color for heading
+}

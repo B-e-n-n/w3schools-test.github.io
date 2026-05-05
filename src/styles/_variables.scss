@@ -1,0 +1,33 @@
+// src/styles/_variables.scss
+
+// Color Variables
+$primary-color: #3498db;
+$secondary-color: #2ecc71;
+$background-color: #f8f9fa;
+$text-color: #333333;
+$table-header-bg: #34495e;
+$table-row-even-bg: #34495e;
+$table-row-hover-bg: rgba(52, 152, 219, 0.1);
+
+// New Color Variables for Tabs
+$color-bg-light: #f0f0f0; // Light background color for tabs
+$color-bg-hover: #e0e0e0; // Background color on hover
+$color-bg-active: #ffffff; // Active tab background color
+$color-border: #ccc; // Border color
+$color-border-active: $primary-color; // Active tab border color (using primary color)
+
+// Font Variables
+$font-stack: 'Montserrat', sans-serif; // Use Montserrat for a modern look
+$base-font-size: 16px;
+$heading-font-size: 2rem;
+$table-heading-font-size: 1.25rem;
+
+// Spacing
+$spacing-small: 8px;
+$spacing-medium: 16px;
+$spacing-large: 24px;
+
+// New Spacing Variables for Tabs
+$padding-tab: $spacing-medium; // Padding for tabs
+$padding-content: $spacing-large; // Padding for tab content
+$border-radius: 4px; // Border radius for tab content

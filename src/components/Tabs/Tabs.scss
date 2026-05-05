@@ -1,0 +1,33 @@
+// src/components/Tabs/Tabs.scss
+@use '../../styles/_variables' as *;
+
+.tabs-container {
+  .tabs {
+    display: flex;
+    cursor: pointer;
+    background-color: $color-bg-light; // Use variable for background color
+    border-bottom: 2px solid $color-border; // Use variable for border color
+
+    .tab {
+      color: $text-color; // Use variable for text color
+      padding: $padding-tab; // Use variable for padding
+      transition: background-color 0.3s;
+
+      &.active {
+        background-color: $color-bg-active; // Use variable for active background color
+        border-bottom: 2px solid $color-border-active; // Use variable for active border color
+      }
+
+      &:hover {
+        background-color: $color-bg-hover; // Use variable for hover background color
+      }
+    }
+  }
+
+  .tab-content {
+    padding: $padding-content; // Use variable for content padding
+    background-color: $color-bg-active; // Use variable for content background color
+    border: 1px solid $color-border; // Use variable for border color
+    border-radius: $border-radius; // Use variable for border radius
+  }
+}

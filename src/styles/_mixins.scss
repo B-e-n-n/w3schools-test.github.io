@@ -1,0 +1,16 @@
+// Flexbox mixin for centering
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  // Responsive font size mixin
+  @mixin responsive-font($size) {
+    font-size: $size;
+  
+    @media (max-width: 600px) {
+      font-size: $size * 0.9; // Adjust size for small screens
+    }
+  }
+  
